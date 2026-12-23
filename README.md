@@ -90,6 +90,12 @@ To go back to stock firmware, flash the unmodified 1.26 with A&H's own utility o
   Claude Code, if you'd like one to walk you through the fix. They tell the agent to ask before
   flashing and how to recover from a failed update.
 
+## Configuration for the Xone 3D on MacOS M1+
+
+The old application used to configure the Xone 3D audio and bit rate no longer works, but a reenginered version is available from 
+[DigiTui](https://github.com/digitui) at 
+[digitui/xone3d-config](https://github.com/digitui/xone3d-config)
+
 ## Licence
 
 MIT, see `LICENSE`. This covers the code in this repository only, not Allen & Heath's firmware.
